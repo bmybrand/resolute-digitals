@@ -59,12 +59,6 @@ const teamSections = [
         linkedin: "https://www.linkedin.com/in/abdul-rafay-000b91201/",
       },
       {
-        name: "Zian Navaid",
-        role: "Sr. Graphics Designer",
-        img: "/assets/rd-image174.webp",
-        linkedin: "https://www.linkedin.com/in/zian-navaid-a33283292/",
-      },
-      {
         name: "Muhammad Ali Hassan",
         role: "UI/UX Designer",
         img: "/assets/rd-image173.webp",
